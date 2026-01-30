@@ -1,0 +1,8 @@
+.linkStyle{
+    text-decoration: none;
+    color: black;
+}
+.linkStyle:hover{
+    text-decoration: underline;
+
+}

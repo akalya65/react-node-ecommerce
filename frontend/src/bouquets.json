@@ -1,0 +1,132 @@
+{
+  "Roses": [
+    {"name": "Red Passion", 
+    "description": "deep red roses.", 
+    "price": 1200,
+     "image": "/images/Rimg1.jpg"
+  },
+    {
+      "name": "Pink Elegance",
+     "description": " soft pink roses.", 
+     "price": 1150, 
+     "image": "/images/Rimg2.jpg"},
+    {"name": "White Grace", 
+    "description": "Pure white roses.", 
+    "price": 1250, 
+    "image": "/images/Rimg3.jpg"},
+    {"name": "Yellow Sunshine", "description": "Bright yellow roses.", "price": 1100, "image": "/images/Rimg4.jpg"},
+    {"name": "Mixed Romance", "description": "Red and pink roses mix.", "price": 1350, "image": "/images/Rimg5.jpg"}
+  ],
+
+  "Lilies": [
+    {"name": "White Lilies", "description": "Elegant white lilies.", "price": 1300, "image": "/images/Limg1.webp"},
+    {"name": "Pink Lilies", "description": "Delicate pink lilies.", "price": 1400, "image": "/images/Limg2.jpg"},
+    {"name": "Mixed Lilies", "description": " white and pink lilies.", "price": 1450, "image": "/images/Limg3.jpg"},
+    {"name": "Oriental Lilies", "description": "Fragrant oriental lilies.", "price": 1600, "image": "/images/Limg4.webp"},
+    {"name": "Stargazer Lilies", "description": "Pink stargazer lilies.", "price": 1550, "image": "/images/Limg5.jpg"}
+  ],
+
+  "Tulips": [
+    {"name": "Red Tulips", "description": "Fresh red tulips.", "price": 900, "image": "/images/Timg1.jpg"},
+    {"name": "Yellow Tulips", "description": "Bright yellow tulips.", "price": 950, "image": "/images/Timg2.jpg"},
+    {"name": "Pink Tulips", "description": "Soft pink tulips.", "price": 1000, "image": "/images/Timg3.webp"},
+    {"name": "Purple Tulips", "description": "Elegant purple tulips .", "price": 1050, "image": "/images/Timg4.jpg"},
+    {"name": "Mixed Tulips", "description": "mixed tulips.", "price": 1100, "image": "/images/Timg5.jpg"}
+  ],
+
+  "Sunflowers": [
+    {"name": "Sunny Delight", "description": "Bright sunflowers .", "price": 850, "image": "/images/Simg1.jpg"},
+    {"name": "Golden Rays", "description": "Golden sunflowers.", "price": 900, "image": "/images/Simg2.jpg"},
+    {"name": "Sunflower Mix", "description": "Sunflowers with greenery.", "price": 950, "image": "/images/Simg3.webp"},
+    {"name": "Summer Sun", "description": "Large sunflowers bouquet.", "price": 1000, "image": "/images/Simg4.jpg"},
+    {"name": "Sunflower Surprise", "description": "Mixed yellow sunflower .", "price": 950, "image": "/images/suimg1.jpg"}
+  ],
+
+  "Orchid": [
+    {"name": "White Orchid", "description": "Elegant white orchids .", "price": 2000, "image": "/images/Oimg1.jpg"},
+    {"name": "Pink Orchid", "description": "Delicate pink orchids.", "price": 2100, "image": "/images/Oimg2.jpg"},
+    {"name": "Purple Orchid", "description": "Beautifull Purple orchids .", "price": 2200, "image": "/images/Oimg3.webp"},
+    {"name": "Orchid Mix", "description": "Mixed color orchids .", "price": 2250, "image": "/images/Oimg4.jpg"},
+    {"name": "Tropical Orchid", "description": "Exotic tropical orchids.", "price": 2300, "image": "/images/Oimg5.jpg"}
+  ],
+
+  "Carnation": [
+    {"name": "Red Carnation", "description": "Classic red carnations.", "price": 800, "image": "/images/Cimg1.jpg"},
+    {"name": "Pink Carnation", "description": "Delicate pink carnations.", "price": 850, "image": "/images/Cimg2.jpg"},
+    {"name": "White Carnation", "description": "Elegant white carnations.", "price": 900, "image": "/images/Cimg3.jpg"},
+    {"name": "Mixed Carnation", "description": " carnations mix.", "price": 950, "image": "/images/Cimg4.webp"},
+    {"name": "Carnation Surprise", "description": "Surprise colorful carnations.", "price": 1000, "image": "/images/Cimg5.webp"}
+  ],
+
+  "Daisy": [
+    {"name": "White Daisy", "description": " elegant white daisies.", "price": 700, "image": "/images/dimg1.webp"},
+    {"name": "Yellow Daisy", "description": "Bright yellow daisies .", "price": 750, "image": "/images/dimg2.jpeg"},
+    {"name": "Pink Daisy", "description": "Soft pinky daisies.", "price": 800, "image": "/images/dimg3.webp"},
+    {"name": "Mixed Daisy", "description": "white,and pink daisies.", "price": 850, "image": "/images/dimg4.jpeg"},
+    {"name": "Daisy Delight", "description": "Fresh daisies bouquet .", "price": 800, "image": "/images/dimg5.webp"}
+  ],
+
+  "Peony": [
+    {"name": "Pink Peony", "description": "Beautiful pink peonies.", "price": 1500, "image": "/images/pimg1.avif"},
+    {"name": "White Peony", "description": "Elegant  white peonies.", "price": 1550, "image": "/images/pimg2.jpeg"},
+    {"name": "Red Peony", "description": "Bright  red peonies .", "price": 1600, "image": "/images/pimg3.jpeg"},
+    {"name": "Peony Mix", "description": "Mixed colors peonies.", "price": 1650, "image": "/images/pimg4.jpg"},
+    {"name": "Pastel Peony", "description": "Soft pastel peonies.", "price": 1500, "image": "/images/pimg5.webp"}
+  ],
+
+  "Chrysanthemum": [
+    {"name": "White Chrysanthemum", "description": "Pure white flower.", "price": 900, "image": "/images/cryimg1.avif"},
+    {"name": "Yellow Chrysanthemum", "description": "Bright yellow flower.", "price": 950, "image": "/images/cryimg2.jpg"},
+    {"name": "Red Chrysanthemum", "description": "Red flower bouquet.", "price": 1000, "image": "/images/cryimg3.jpg"},
+    {"name": "Mixed Chrysanthemum", "description": "Mixed colors flower .", "price": 1050, "image": "/images/cryimg4.jpeg"},
+    {"name": "Chrysanthemum Delight", "description": "Elegant flower .", "price": 1000, "image": "/images/cryimg5.jpeg"}
+  ],
+
+  "Marigold": [
+    {"name": "Golden Marigold", "description": "Bright golden marigolds.", "price": 800, "image": "/images/mimg1.jpg"},
+    {"name": "Orange Marigold", "description": "Vibrant orange marigolds.", "price": 850, "image": "/images/mimg2.jpeg"},
+    {"name": "Marigold Mix", "description": "Golden and orange marigolds.", "price": 900, "image": "/images/mimg3.jpg"},
+    {"name": "Mini Marigold", "description": "Small elegant marigold.", "price": 750, "image": "/images/mimg4.webp"},
+    {"name": "Marigold Surprise", "description": "Surprise colorful marigolds.", "price": 950, "image": "/images/mimg5.avif"}
+  ],
+
+  "Hydrangea": [
+    {"name": "Blue Hydrangea", "description": "Elegant blue hydrangea.", "price": 1500, "image": "/images/himg1.jpeg"},
+    {"name": "Pink Hydrangea", "description": "Soft pink hydrangeas.", "price": 1550, "image": "/images/himg2.png"},
+    {"name": "White Hydrangea", "description": "Elegant  white hydrangeas.", "price": 1600, "image": "/images/himg3.jpg"},
+    {"name": "Mixed Hydrangea", "description": "Mixed color hydrangea.", "price": 1650, "image": "/images/himg4.jpg"},
+    {"name": "Hydrangea Delight", "description": "Elegant hydrangeas .", "price": 1700, "image": "/images/himg5.webp"}
+  ],
+
+  "Gerbera": [
+    {"name": "Red Gerbera", "description": "Bright red gerberas.", "price": 900, "image": "/images/gimg1.webp"},
+    {"name": "Pink Gerbera", "description": "Delicate pink gerberas.", "price": 950, "image": "/images/gimg2.jpeg"},
+    {"name": "Yellow Gerbera", "description": "Cheerful yellow gerberas.", "price": 1000, "image": "/images/gimg3.webp"},
+    {"name": "Mixed Gerbera", "description": "Mixed color gerberas.", "price": 1050, "image": "/images/gimg4.jpg"},
+    {"name": "Gerbera Surprise", "description": "Colorful gerberas .", "price": 1100, "image": "/images/gimg5.jpeg"}
+  ],
+
+  "Iris": [
+    {"name": "Blue Iris", "description": "Elegant blue iris .", "price": 1100, "image": "/images/Iimg1.webp"},
+    {"name": "Purple Iris", "description": "Deep purple iris .", "price": 1150, "image": "/images/Iimg2.webp"},
+    {"name": "White Iris", "description": "Pure white iris bouquet.", "price": 1200, "image": "/images/Iimg3.jpg"},
+    {"name": "Mixed Iris", "description": "Blue, purple and iris mix .", "price": 1250, "image": "/images/Iimg4.jpeg"},
+    {"name": "Iris Delight", "description": "Beautiful iris mix.", "price": 1300, "image": "/images/Iimg5.jpg"}
+  ],
+
+  "Gardenia": [
+    {"name": "White Gardenia", "description": "Fragrant  white gardenias .", "price": 1400, "image": "/images/garimg1.jpeg"},
+    {"name": "Pink Gardenia", "description": "Soft pink gardenias t.", "price": 1450, "image": "/images/garimg2.jpeg"},
+    {"name": "Mixed Gardenia", "description": "White gardenias  mix.", "price": 1500, "image": "/images/garimg3.webp"},
+    {"name": "Gardenia Elegance", "description": "Elegant gardenia .", "price": 1550, "image": "/images/garimg4.webp"},
+    {"name": "Gardenia Surprise", "description": "Surprise gardenias bouquet.", "price": 1600, "image": "/images/garimg5.jpeg"}
+  ],
+
+  "Lavender": [
+    {"name": "Purple Lavender", "description": " purple lavender with rose.", "price": 1200, "image": "/images/laimg1.webp"},
+    {"name": "White Lavender", "description": "Elegant lavender mix.", "price": 1250, "image": "/images/laimg2.jpg"},
+    {"name": "Lavender Mix", "description": " elegant lavender  .", "price": 1300, "image": "/images/laimg3.jpeg"},
+    {"name": "Lavender Bliss", "description": "Relaxing lavender bouquet.", "price": 1350, "image": "/images/laimg4.jpg"},
+    {"name": "Lavender Delight", "description": "Beautiful lavender.", "price": 1400, "image": "/images/laimg5.jpeg"}
+  ]
+}
